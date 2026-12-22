@@ -1,0 +1,30 @@
+{
+  "name": "ppc-paid-media-skills",
+  "displayName": "PPC & Paid Media Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 PPC and paid media agent skills for paid search, paid social, media buying, budget forecasting, campaign QA, creative testing, conversion measurement, attribution, and cross-channel optimization.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/ppc-paid-media-skills",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "PPC",
+    "paid media",
+    "paid search",
+    "paid social",
+    "media buying",
+    "Google Ads",
+    "Microsoft Advertising",
+    "Meta Ads",
+    "LinkedIn Ads",
+    "ad optimization",
+    "conversion tracking",
+    "cross-channel attribution",
+    "agent skills"
+  ]
+}
